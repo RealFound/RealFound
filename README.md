@@ -49,21 +49,33 @@ Freelance & commission-based — currently open to team collaborations.
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>🎨 musa-portfolio</h4>
-      <p>Minecraft developer portfolio — React, Three.js & GSAP with live 3D scenes.</p>
-      <a href="https://github.com/RealFound/musa-portfolio">view repo →</a>
+      <h4>☄️ lbMeteorEvents</h4>
+      <p>Config-driven meteor event — meteors, reward pools, claims, custom event API.</p>
+      <a href="https://github.com/RealFound/lbMeteorEvents">view repo →</a>
     </td>
     <td width="50%" valign="top">
-      <h4>⏱️ LBTimer</h4>
-      <p>Configurable timer & countdown workflows for Minecraft servers.</p>
-      <a href="https://github.com/RealFound/LBTimer">view repo →</a>
+      <h4>🛡️ lbShieldEditor</h4>
+      <p>GUI shield pattern editor — real banner pattern data, saved designs per player.</p>
+      <a href="https://github.com/RealFound/lbShieldEditor">view repo →</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>🌾 LTarla</h4>
-      <p>Custom farming system — crops, growth stages & rewards.</p>
-      <a href="https://github.com/RealFound/LTarla">view repo →</a>
+      <h4>🎁 lbDailyRewards</h4>
+      <p>Daily reward calendar with streaks — GUI, config-driven reward pools.</p>
+      <a href="https://github.com/RealFound/lbDailyRewards">view repo →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🌈 lbRainbow</h4>
+      <p>Animated rainbow block walls for lobbies — WorldEdit selection support.</p>
+      <a href="https://github.com/RealFound/lbRainbow">view repo →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🎨 musa-portfolio</h4>
+      <p>Minecraft developer portfolio — React, Three.js & GSAP with live 3D scenes.</p>
+      <a href="https://github.com/RealFound/musa-portfolio">view repo →</a>
     </td>
     <td width="50%" valign="top">
       <h4>🔒 more work</h4>
