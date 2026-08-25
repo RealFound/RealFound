@@ -12,7 +12,6 @@ main: dev.realfound.Musa
 version: 2026.8
 author: Musa
 description: Freelance Minecraft plugin & pack developer. Web & Discord too.
-softdepend: [YourServerNetwork]
 ```
 
 # Musa — plugin developer, pack author, web & Discord dev.
