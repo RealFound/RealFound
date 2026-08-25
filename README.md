@@ -46,20 +46,39 @@ Freelance & commission-based — currently open to team collaborations.
 
 ## Featured work
 
-<p>
-  <a href="https://github.com/realfound/musa-portfolio">
-    <img align="center" width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=realfound&repo=musa-portfolio&bg_color=0D1117&title_color=4ADE80&text_color=9BA3C0&border_color=30363D" alt="musa-portfolio" />
-  </a>
-  <a href="https://github.com/realfound/Riskli-ksir-v1.0">
-    <img align="center" width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=realfound&repo=Riskli-ksir-v1.0&bg_color=0D1117&title_color=4ADE80&text_color=9BA3C0&border_color=30363D" alt="Riskli-ksir-v1.0" />
-  </a>
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🎨 musa-portfolio</h4>
+      <p>Minecraft developer portfolio — React, Three.js & GSAP with live 3D scenes.</p>
+      <a href="https://github.com/RealFound/musa-portfolio">view repo →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🧪 Riskli-ksir-v1.0</h4>
+      <p>Luck-based, customizable potion market plugin for Paper/Spigot.</p>
+      <a href="https://github.com/RealFound/Riskli-ksir-v1.0">view repo →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>⏱️ LBTimer</h4>
+      <p>Configurable timer & countdown workflows for Minecraft servers.</p>
+      <a href="https://github.com/RealFound/LBTimer">view repo →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🌾 LTarla</h4>
+      <p>Custom farming system — crops, growth stages & rewards.</p>
+      <a href="https://github.com/RealFound/LTarla">view repo →</a>
+    </td>
+  </tr>
+</table>
 
-## Stats
+## Status
 
 <p>
-  <img align="center" height="170" src="https://github-readme-stats.vercel.app/api/?username=realfound&show_icons=true&rank_icon=github&include_all_commits=true&bg_color=0D1117&title_color=4ADE80&icon_color=FACC15&text_color=9BA3C0&border_color=30363D" alt="github stats" />
-  <img align="center" height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=realfound&layout=compact&langs_count=6&bg_color=0D1117&title_color=4ADE80&text_color=9BA3C0&border_color=30363D" alt="top languages" />
+  <img src="https://img.shields.io/badge/open_to-team_collaborations-4ade80?style=for-the-badge" alt="open to collaborations" />
+  <img src="https://img.shields.io/badge/freelance-available-facc15?style=for-the-badge" alt="freelance available" />
+  <img src="https://img.shields.io/badge/languages-Java_•_TypeScript-38bdf8?style=for-the-badge" alt="languages" />
 </p>
 
 ## Work with me
