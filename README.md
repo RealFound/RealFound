@@ -54,21 +54,21 @@ Freelance & commission-based — currently open to team collaborations.
       <a href="https://github.com/RealFound/musa-portfolio">view repo →</a>
     </td>
     <td width="50%" valign="top">
-      <h4>🧪 Riskli-ksir-v1.0</h4>
-      <p>Luck-based, customizable potion market plugin for Paper/Spigot.</p>
-      <a href="https://github.com/RealFound/Riskli-ksir-v1.0">view repo →</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <h4>⏱️ LBTimer</h4>
       <p>Configurable timer & countdown workflows for Minecraft servers.</p>
       <a href="https://github.com/RealFound/LBTimer">view repo →</a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h4>🌾 LTarla</h4>
       <p>Custom farming system — crops, growth stages & rewards.</p>
       <a href="https://github.com/RealFound/LTarla">view repo →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🔒 more work</h4>
+      <p>Client & private projects — available on request.</p>
+      <a href="#work-with-me">get in touch →</a>
     </td>
   </tr>
 </table>
